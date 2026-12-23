@@ -271,7 +271,7 @@ function writeSitemapAndRobots(dir, entries) {
   fs.writeFileSync(path.join(dir, 'sitemap.xml'), xml);
   fs.writeFileSync(
     path.join(dir, 'robots.txt'),
-    `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`
+    `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n`
   );
   return locs;
 }
